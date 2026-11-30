@@ -4,10 +4,10 @@ layout: default
 
 ## About
 
-Spleen Attack!! is an educational game that uses scientific data from a [peer-reviewed research paper](https://www.cell.com/cell-reports/fulltext/S2211-1247(24)00645-4) to show you the internal structure of an immune organ, the spleen, and how this structure is critical for fighting infectious diseases & cancer.
+Spleen Attack!! is an educational game that uses scientific data from a [peer-reviewed research paper](https://www.cell.com/cell-reports/fulltext/S2211-1247(24)00645-4){:target="_blank" rel="noopener"} to show you the internal structure of an immune organ, the spleen, and how this structure is critical for fighting infectious diseases & cancer.
 
 <figure class="paper-figure">
-  <a href="https://doi.org/10.1016/j.celrep.2024.114317">
+  <a href="https://doi.org/10.1016/j.celrep.2024.114317" target="_blank" rel="noopener">
     <img src="{{ '/images/gr3_dark.webp' | relative_url }}" alt="Research Paper Fig. 3E" class="paper-image">
   </a>
 </figure>
@@ -15,7 +15,7 @@ Spleen Attack!! is an educational game that uses scientific data from a [peer-re
 <p class="paper-ref">
   Williams CG, Moreira ML, Asatsuma T, …, Haque A.
   <em>Plasmodium</em> infection induces phenotypic, clonal, and spatial diversity among differentiating CD4<sup>+</sup> T cells.
-  <em>Cell Reports</em>. 2024;43(6):114317. [<a href="https://www.cell.com/cell-reports/fulltext/S2211-1247(24)00645-4">URL</a>]
+  <em>Cell Reports</em>. 2024;43(6):114317. [<a href="https://www.cell.com/cell-reports/fulltext/S2211-1247(24)00645-4" target="_blank" rel="noopener">URL</a>]
 </p>
 
 
@@ -68,9 +68,9 @@ On older versions of macOS (Monterey and earlier), right-click (or Control-click
 Spleen Attack!! is a project of the Melbourne Data Analytics Platform (MDAP) and the Peter Doherty Institute for Infection and Immunity.
 
 Developers:
-- [Gabriele Marini](https://findanexpert.unimelb.edu.au/profile/831603-gabriele-marini) (MDAP)
-- [Edoardo Tescari](https://findanexpert.unimelb.edu.au/profile/428364-edoardo-tescari) (MDAP)
-- [Ashraful Haque](https://findanexpert.unimelb.edu.au/profile/787906-ashraful-haque) (Doherty Institute)
+- [Gabriele Marini](https://findanexpert.unimelb.edu.au/profile/831603-gabriele-marini){:target="_blank" rel="noopener"} (MDAP)
+- [Edoardo Tescari](https://findanexpert.unimelb.edu.au/profile/428364-edoardo-tescari){:target="_blank" rel="noopener"} (MDAP)
+- [Ashraful Haque](https://findanexpert.unimelb.edu.au/profile/787906-ashraful-haque){:target="_blank" rel="noopener"} (Doherty Institute)
 
 
 Education consultants:
