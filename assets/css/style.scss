@@ -100,6 +100,13 @@ body {
   box-sizing: border-box;
 }
 
+// Eggshell lettering on a transparent background: made for dark backgrounds, so no plate needed.
+.gtac-logo {
+  right: 20px;
+  top: 112px;
+  height: 64px;
+}
+
 // The paper's figure, centred in the panel; it shrinks to fit on narrow screens.
 .paper-figure {
   margin: 1.5rem 0 0.75rem;

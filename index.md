@@ -28,12 +28,25 @@ By downloading the game, you agree to the [Terms of Use](#terms-of-use) below.
 
 ## System Requirements
 
-- OS: Windows / Mac / Linux
-- [Any other specs/requirements]
+- **Windows:** a PC with a dedicated graphics card. On an NVIDIA RTX 4070 Ti the game runs at about 150–200 frames per second.
+- **Mac:** a MacBook Pro with an Apple M3 chip runs the game at about 40 frames per second. Older or less powerful Macs may run it more slowly.
 
-## Instructions for Installations and Use
+## Instructions for Installation and Use
 
-...
+1. Click **Download the latest release** above. It opens the game's page on GitHub.
+2. Under **Assets**, download the zip file for your computer: the Windows one contains the game as an `.exe`, the Mac one as an `.app`.
+3. Unzip the file, then double-click the `.exe` (Windows) or the `.app` (Mac) to start playing.
+
+### Opening the game on a Mac
+
+The Mac version isn't signed with an Apple developer certificate, so macOS blocks it the first time you open it, with a message that it can't be verified. You only need to allow it once:
+
+1. Double-click the app. When macOS blocks it, click **Done** (or **OK**).
+2. Open **System Settings → Privacy & Security** and scroll down to the **Security** section.
+3. Next to the message saying "Spleen Attack" was blocked, click **Open Anyway**, then enter your password or use Touch ID.
+4. Click **Open** in the final confirmation. The game starts, and macOS won't ask again.
+
+On older versions of macOS (Monterey and earlier), right-click (or Control-click) the app, choose **Open**, then click **Open** in the dialog.
 
 ## Credits
 
@@ -43,6 +56,12 @@ Developers:
 - Gabriele Marini (MDAP)
 - Edoardo Tescari (MDAP)
 - Ashraful Haque (Doherty Institute)
+
+
+Education consultants:
+- Richard Bader (GTAC)
+- Autumn Bricker (GTAC)
+
 
 ## Terms of Use
 
