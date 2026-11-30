@@ -20,8 +20,9 @@ Spleen Attack!! is an educational game that uses scientific data from a [peer-re
 
 
 ## Download
-
-🎮 [Download the latest release](https://github.com/unimelbmdap/spleen-attack/releases/latest)
+🎮 Download the latest release for your OS:
+- [MacOS](https://github.com/unimelbmdap/spleen-attack/releases/latest/download/SpleenAttack-MacOS.zip)
+- [Windows](https://github.com/unimelbmdap/spleen-attack/releases/latest/download/SpleenAttack-Windows-x64.zip) 
 
 By downloading the game, you agree to the [Terms of Use](#terms-of-use) below.
 {: .download-note}
