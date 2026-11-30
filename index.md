@@ -21,8 +21,22 @@ Spleen Attack!! is an educational game that uses scientific data from a [peer-re
 
 ## Download
 🎮 Download the latest release for your OS:
-- [MacOS](https://github.com/unimelbmdap/spleen-attack/releases/latest/download/SpleenAttack-MacOS.zip)
-- [Windows](https://github.com/unimelbmdap/spleen-attack/releases/latest/download/SpleenAttack-Windows-x64.zip) 
+
+<span id="latest-version" class="release-version" hidden></span>
+[MacOS](https://github.com/unimelbmdap/spleen-attack/releases/latest/download/SpleenAttack-MacOS.zip){: .download-btn}
+[Windows](https://github.com/unimelbmdap/spleen-attack/releases/latest/download/SpleenAttack-Windows-x64.zip){: .download-btn}
+{: .download-buttons}
+
+<script>
+  // Show the latest release's version number (e.g. "v1.0") next to the links. If the request fails, the badge stays hidden.
+  fetch("https://api.github.com/repos/unimelbmdap/spleen-attack/releases/latest")
+    .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+    .then(function (d) {
+      var el = document.getElementById("latest-version");
+      if (d.tag_name) { el.textContent = d.tag_name; el.hidden = false; }
+    })
+    .catch(function () {});
+</script>
 
 By downloading the game, you agree to the [Terms of Use](#terms-of-use) below.
 {: .download-note}
@@ -54,9 +68,9 @@ On older versions of macOS (Monterey and earlier), right-click (or Control-click
 Spleen Attack!! is a project of the Melbourne Data Analytics Platform (MDAP) and the Peter Doherty Institute for Infection and Immunity.
 
 Developers:
-- Gabriele Marini (MDAP)
-- Edoardo Tescari (MDAP)
-- Ashraful Haque (Doherty Institute)
+- [Gabriele Marini](https://findanexpert.unimelb.edu.au/profile/831603-gabriele-marini) (MDAP)
+- [Edoardo Tescari](https://findanexpert.unimelb.edu.au/profile/428364-edoardo-tescari) (MDAP)
+- [Ashraful Haque](https://findanexpert.unimelb.edu.au/profile/787906-ashraful-haque) (Doherty Institute)
 
 
 Education consultants:
