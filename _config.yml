@@ -1,8 +1,11 @@
 title: Spleen Attack!!
 description: An educational game about how the spleen protects against infection and cancer.
 theme: jekyll-theme-cayman
-# Google Analytics 4 measurement ID (looks like G-XXXXXXXXXX). Leave empty to turn analytics off.
-google_analytics: G-R4HWQ52475
+# Google Analytics 4 measurement IDs (look like G-XXXXXXXXXX), one per property. Page views and
+# download events are sent to every ID listed. Leave the list empty to turn analytics off.
+google_analytics:
+  - G-R4HWQ52475
+  # - G-XXXXXXXXXX   # second property: uncomment and put the real ID here
 # The background's demo page, notes and data-export script aren't part of the site.
 exclude:
   - WebBackground/index.html

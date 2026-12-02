@@ -23,8 +23,8 @@ Spleen Attack!! is an educational game that uses scientific data from a [peer-re
 🎮 Download the latest release for your OS:
 
 <span id="latest-version" class="release-version" hidden></span>
-[MacOS](https://github.com/unimelbmdap/spleen-attack/releases/latest/download/SpleenAttack-MacOS.zip){: .download-btn}
-[Windows](https://github.com/unimelbmdap/spleen-attack/releases/latest/download/SpleenAttack-Windows-x64.zip){: .download-btn}
+[MacOS](https://github.com/unimelbmdap/spleen-attack/releases/latest/download/SpleenAttack-MacOS.zip){: .download-btn data-os="MacOS"}
+[Windows](https://github.com/unimelbmdap/spleen-attack/releases/latest/download/SpleenAttack-Windows-x64.zip){: .download-btn data-os="Windows"}
 {: .download-buttons}
 
 <script>
@@ -36,6 +36,41 @@ Spleen Attack!! is an educational game that uses scientific data from a [peer-re
       if (d.tag_name) { el.textContent = d.tag_name; el.hidden = false; }
     })
     .catch(function () {});
+
+  // Google Analytics: record a "game_download" event, with the OS, each time a download button is clicked.
+  // (gtag only exists on the live site, so this does nothing in local previews.)
+  document.querySelectorAll(".download-btn").forEach(function (a) {
+    a.addEventListener("click", function () {
+      if (typeof gtag === "function") {
+        gtag("event", "game_download", { os: a.dataset.os, link_url: a.href, transport_type: "beacon" });
+      }
+    });
+  });
+
+  // Hidden download counts: only shown when the page is opened with "?stats" at the end of the address.
+  // They add up GitHub's download counters for each OS across all releases.
+  if (new URLSearchParams(location.search).has("stats")) {
+    fetch("https://api.github.com/repos/unimelbmdap/spleen-attack/releases?per_page=100")
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+      .then(function (releases) {
+        var totals = { MacOS: 0, Windows: 0 };
+        releases.forEach(function (rel) {
+          rel.assets.forEach(function (asset) {
+            Object.keys(totals).forEach(function (os) {
+              if (asset.name.toLowerCase().indexOf(os.toLowerCase()) !== -1) totals[os] += asset.download_count;
+            });
+          });
+        });
+        document.querySelectorAll(".download-btn").forEach(function (a) {
+          var span = document.createElement("span");
+          span.className = "download-count";
+          span.textContent = totals[a.dataset.os].toLocaleString();
+          span.title = "Total downloads from GitHub";
+          a.appendChild(span);
+        });
+      })
+      .catch(function () {});
+  }
 </script>
 
 By downloading the game, you agree to the [Terms of Use](#terms-of-use) below.

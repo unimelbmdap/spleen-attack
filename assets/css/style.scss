@@ -128,6 +128,16 @@ body {
     }
   }
 
+  // Small download count inside a button (only shown on the "?stats" version of the page).
+  .download-count {
+    margin-left: 0.6em;
+    padding: 0.05rem 0.5rem;
+    border-radius: 999px;
+    background: rgba(255, 156, 143, 0.25);
+    font-size: 0.8em;
+    font-weight: 700;
+  }
+
   // Older browsers without backdrop-filter: a more solid panel instead, so text stays readable.
   @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
     background: rgba(24, 5, 7, 0.85);
